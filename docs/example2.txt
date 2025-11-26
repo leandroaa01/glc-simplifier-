@@ -1,0 +1,34 @@
+# example2.txt
+# O caractere '#' delimita o inicio de um comentário.
+
+# Neste modelo, cada seção delimita uma das partes que compõem uma
+# gramática formal G = (V, Σ, S, P).
+
+# Neste modelo, nenhuma das partes que compõe uma gramática formal
+# é inferido automaticamente.
+
+# O caractere '&' representa o a palavra vazia.
+
+# Esta seção descreve as variáveis da gramática.
+[variaveis]
+S
+A
+B
+C
+
+# Esta seção descreve os símbolos terminais da gramática.
+[terminais]
+a
+b
+c
+
+# Esta seção descreve a variável inicial da gramática.
+[inicial]
+S
+
+# Esta seção descreve as regras de produção da gramática.
+[regras]
+S -> aA | B | BC
+A -> AB | b
+B -> CA | bAc | &
+C -> a | AB | c | &

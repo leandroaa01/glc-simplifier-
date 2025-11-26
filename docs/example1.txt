@@ -1,0 +1,15 @@
+# example1.txt
+# O caractere '#' delimita o inicio de um comentário.
+
+# Neste modelo, as variáveis, os terminais e as regras de produção
+# são inferidos automaticamente.
+
+# Neste modelo, a primeira linha de regra de produção lida define
+# a variável inicial.
+
+# O caractere '&' representa o a palavra vazia.
+
+S -> aA | B | BC
+A -> AB | b
+B -> CA | bAc | &
+C -> a | AB | c | &
